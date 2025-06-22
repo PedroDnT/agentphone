@@ -51,7 +51,7 @@ frozenlist==1.5.0
     #   aiosignal
 fsspec==2025.3.0
     # via huggingface-hub
-h11==0.14.0
+h11==0.16.0
     # via httpcore
 httpcore==1.0.7
     # via httpx
@@ -134,7 +134,7 @@ propcache==0.3.0
     # via
     #   aiohttp
     #   yarl
-protobuf==6.30.0
+protobuf==6.31.1
     # via
     #   livekit
     #   livekit-agents
@@ -164,7 +164,7 @@ pyyaml==6.0.2
     #   transformers
 regex==2024.11.6
     # via transformers
-requests==2.32.3
+requests==2.32.4
     # via
     #   huggingface-hub
     #   transformers
@@ -187,7 +187,7 @@ tqdm==4.67.1
     #   huggingface-hub
     #   openai
     #   transformers
-transformers==4.49.0
+transformers==4.50.0
     # via livekit-plugins-turn-detector
 types-protobuf==4.25.0.20240417
     # via
@@ -206,7 +206,7 @@ typing-extensions==4.12.2
     #   pydantic-core
     #   restack-ai
     #   temporalio
-urllib3==2.3.0
+urllib3==2.5.0
     # via requests
 watchfiles==0.24.0
     # via livekit-agents

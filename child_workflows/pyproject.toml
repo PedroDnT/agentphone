@@ -8,7 +8,7 @@ readme = "README.md"
 dependencies = [
     "pydantic>=2.10.6",
     "watchfiles>=1.0.4",
-    "python-dotenv==1.0.1",
+    "python-dotenv==1.2.2",
     "restack-ai>=0.0.89",
     "temporalio[opentelemetry]>=1.11.1",
     "opentelemetry-exporter-otlp-proto-grpc==1.18.0",
